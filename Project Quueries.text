@@ -1,0 +1,73 @@
+create database GroceryStore;
+
+
+create table Seller
+(
+Seller_ID varchar(50) primary key,
+Name varchar(50),
+Age int,
+Phone varchar(50),
+Designation varchar(50),
+Pasword varchar(50)
+)
+
+
+insert into Seller values ('GMS-1','Hasan',30,'01796847183','Owner','1412');
+insert into Seller values ('GMS-2','Abdul Aziz',25,'01753682381','Seller','1413');
+
+select * from Seller;
+
+
+create table Product
+(
+Product_ID varchar(50) primary key,
+Product_Name varchar(50),
+Quantity int,
+Price int,
+Catagory varchar(50)
+)
+
+
+
+Create table Category
+(
+Category_ID varchar(50) primary key,
+Name varchar(50),
+Description varchar(50)
+)
+
+Select * from Category;
+
+
+
+
+Create table Bill
+(
+Bill_ID varchar(50) primary key,
+Seller_Name varchar(50),
+Billing_Date date,
+Total_Amount int,
+)
+
+
+Select * from Bill;
+
+
+
+
+create table AddOrder
+(
+Selling_date date,
+Name varchar(50),
+Price int,
+Quantity int,
+Total int
+)
+
+
+insert into AddOrder values('04-05-2023','Apple',15,4,60);
+select * from AddOrder;
+
+
+
+
