@@ -1,0 +1,17 @@
+C:\Users\mahmu\OneDrive\Desktop\C# FINAL TERM PROJECT SUBMISSION\GroceryStoreManagementSystem\GroceryStoreManagementSystem\bin\Debug\GroceryStoreManagementSystem.exe.config
+C:\Users\mahmu\OneDrive\Desktop\C# FINAL TERM PROJECT SUBMISSION\GroceryStoreManagementSystem\GroceryStoreManagementSystem\bin\Debug\GroceryStoreManagementSystem.exe
+C:\Users\mahmu\OneDrive\Desktop\C# FINAL TERM PROJECT SUBMISSION\GroceryStoreManagementSystem\GroceryStoreManagementSystem\bin\Debug\GroceryStoreManagementSystem.pdb
+C:\Users\mahmu\OneDrive\Desktop\C# FINAL TERM PROJECT SUBMISSION\GroceryStoreManagementSystem\GroceryStoreManagementSystem\bin\Debug\Microsoft.VisualBasic.PowerPacks.dll
+C:\Users\mahmu\OneDrive\Desktop\C# FINAL TERM PROJECT SUBMISSION\GroceryStoreManagementSystem\GroceryStoreManagementSystem\bin\Debug\Microsoft.VisualBasic.PowerPacks.xml
+C:\Users\mahmu\OneDrive\Desktop\C# FINAL TERM PROJECT SUBMISSION\GroceryStoreManagementSystem\GroceryStoreManagementSystem\obj\Debug\GroceryStoreManagementSystem.csproj.AssemblyReference.cache
+C:\Users\mahmu\OneDrive\Desktop\C# FINAL TERM PROJECT SUBMISSION\GroceryStoreManagementSystem\GroceryStoreManagementSystem\obj\Debug\GroceryStoreManagementSystem.FormLogin.resources
+C:\Users\mahmu\OneDrive\Desktop\C# FINAL TERM PROJECT SUBMISSION\GroceryStoreManagementSystem\GroceryStoreManagementSystem\obj\Debug\GroceryStoreManagementSystem.Properties.Resources.resources
+C:\Users\mahmu\OneDrive\Desktop\C# FINAL TERM PROJECT SUBMISSION\GroceryStoreManagementSystem\GroceryStoreManagementSystem\obj\Debug\GroceryStoreManagementSystem.csproj.GenerateResource.cache
+C:\Users\mahmu\OneDrive\Desktop\C# FINAL TERM PROJECT SUBMISSION\GroceryStoreManagementSystem\GroceryStoreManagementSystem\obj\Debug\GroceryStoreManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\mahmu\OneDrive\Desktop\C# FINAL TERM PROJECT SUBMISSION\GroceryStoreManagementSystem\GroceryStoreManagementSystem\obj\Debug\GroceryStoreManagementSystem.csproj.CopyComplete
+C:\Users\mahmu\OneDrive\Desktop\C# FINAL TERM PROJECT SUBMISSION\GroceryStoreManagementSystem\GroceryStoreManagementSystem\obj\Debug\GroceryStoreManagementSystem.exe
+C:\Users\mahmu\OneDrive\Desktop\C# FINAL TERM PROJECT SUBMISSION\GroceryStoreManagementSystem\GroceryStoreManagementSystem\obj\Debug\GroceryStoreManagementSystem.pdb
+C:\Users\mahmu\OneDrive\Desktop\C# FINAL TERM PROJECT SUBMISSION\GroceryStoreManagementSystem\GroceryStoreManagementSystem\obj\Debug\GroceryStoreManagementSystem.Category.resources
+C:\Users\mahmu\OneDrive\Desktop\C# FINAL TERM PROJECT SUBMISSION\GroceryStoreManagementSystem\GroceryStoreManagementSystem\obj\Debug\GroceryStoreManagementSystem.Product.resources
+C:\Users\mahmu\OneDrive\Desktop\C# FINAL TERM PROJECT SUBMISSION\GroceryStoreManagementSystem\GroceryStoreManagementSystem\obj\Debug\GroceryStoreManagementSystem.Seller.resources
+C:\Users\mahmu\OneDrive\Desktop\C# FINAL TERM PROJECT SUBMISSION\GroceryStoreManagementSystem\GroceryStoreManagementSystem\obj\Debug\GroceryStoreManagementSystem.SellingForm.resources
